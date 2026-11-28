@@ -121,6 +121,15 @@ The masthead is the date itself, and the news cutoff is fixed at
   sits at a more natural proportion, its pins still at their
   audited true coordinates. No story, headline or figure
   changed.
+- Revision 11 (28 Nov 2026): the DATE CHECK panel is restyled
+  calm and secondary — it is yesterday's news and must not
+  compete with today's. The red x marks are gone (small muted
+  slate-cyan bullet dots instead), the items grow to 16px, and
+  the panel gains a soft slate-blue title band with a small
+  clock glyph and the title in navy, a very subtle zebra tint
+  on odd rows and a thin column divider. A pixel diff against
+  revision 10 confirms every changed pixel sits inside the
+  DATE CHECK panel. No story, headline or figure changed.
 
 ## Verification
 

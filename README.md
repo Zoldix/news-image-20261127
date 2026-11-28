@@ -51,6 +51,16 @@ The masthead is the date itself, and the news cutoff is fixed at
   given a higher-contrast, more dramatic broadsheet treatment —
   deeper navy, a gold rule, larger lead type. No story, headline or
   figure changed.
+- Revision 5 (28 Nov 2026): the top of the page follows a reference
+  masthead the user supplied — a stat box in the top-right corner
+  (15 stories, 7 regions, 10 fields; the fields are the slate's ten
+  primary topics: markets, elections, war, economy, politics,
+  diplomacy, navy, courts, disaster, migration), a one-line
+  sub-headline under the date naming the three lead stories, and a
+  colour-coded region tab bar under the masthead whose counts are
+  the day's real per-region counts (N. America 2, Latin America 1,
+  Europe 5, Middle East 3, Africa 1, Asia 2, Oceania 1). Everything
+  below the tab bar is the revision 4 page, rebalanced to fit.
 
 ## Verification
 

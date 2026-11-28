@@ -81,6 +81,16 @@ The masthead is the date itself, and the news cutoff is fixed at
   red x marks. No story, headline or figure changed; four card
   bodies were re-trimmed to the narrower text zone with every fact
   and number preserved.
+- Revision 7 (28 Nov 2026): only the masthead and the accent scheme
+  change. The date title grows from 50px to 68px condensed bold —
+  still one line, still the largest element on the page — and the
+  stat badge is compacted to clear its width. Yellow is retired as
+  an accent colour: the brand pill, stat badge, masthead rule,
+  timeline label, footer and DATE CHECK panel now use a single
+  bright cyan (#35C4F0) accent on the deep-blue masthead (the DATE
+  CHECK panel moves from cream to pale blue), the big suns in the
+  lead art are hue-shifted to warm orange, and the REPORTED pill
+  turns burnt orange. No story, headline or figure changed.
 
 ## Verification
 

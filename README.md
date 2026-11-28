@@ -23,9 +23,9 @@ The masthead is the date itself, and the news cutoff is fixed at
 - **Top story:** US stocks post best week in a year — the S&P 500 gains
   1.6% to 7,297.49; the Nasdaq is up 2.3%, the Dow 1.2%; the best week in
   over a year. (AP, cross-checked; CONFIRMED)
-- **Second story:** China stocks surge most in 2 years — Shanghai gains
+- **Second story:** China stocks rise most in 2 years — Shanghai gains
   3.7% and the CSI 300 is up 4.2% as Beijing backs state buyers; chip
-  shares jump 15%. (Reuters; CONFIRMED)
+  shares rise 15%. (Reuters; CONFIRMED)
 - **Third story:** NZ election ends in deadlock — the final count leaves
   Luxon on 65/130 seats, one short of a majority; newcomer Opportunity
   holds the balance. (AP; CONFIRMED)

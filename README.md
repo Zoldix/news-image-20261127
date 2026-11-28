@@ -91,6 +91,18 @@ The masthead is the date itself, and the news cutoff is fixed at
   CHECK panel moves from cream to pale blue), the big suns in the
   lead art are hue-shifted to warm orange, and the REPORTED pill
   turns burnt orange. No story, headline or figure changed.
+- Revision 8 (28 Nov 2026): only the three lead illustrations
+  change, replaced with iconic scenes at the user's direction.
+  Lead 1 is now the Statue of Liberty (crown and torch whole)
+  with a US flag and a bold green rising arrow over Wall Street
+  columns; lead 2 is the Shanghai skyline with the Oriental
+  Pearl Tower whole beside a pagoda, a red Chinese flag with
+  gold stars and a red rising chart line; lead 3 is Wellington's
+  Beehive whole with a New Zealand flag, a silver fern, a plain
+  ballot box and a kiwi silhouette against a half-navy, half-red
+  disc. A pixel diff against revision 7 confirms every changed
+  pixel sits inside the three lead art boxes. No story, headline
+  or figure changed.
 
 ## Verification
 

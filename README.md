@@ -29,13 +29,17 @@ The masthead is the date itself, and the news cutoff is fixed at
 - **Third story:** NZ election ends in deadlock — the final count leaves
   Luxon on 65/130 seats, one short of 66. (AP; CONFIRMED)
 - **Twelve main cards:** 155 drones hit Ukraine · Gaza strikes kill 7 on
-  Friday · Germany passes 2027 budget · Lula taps banker · Trump backs
-  Iraq crackdown · Russian flotilla turns back · Cult leader guilty,
-  123 dead · Karachi collapse kills 8 · US disables 15th blockade ship ·
-  Zelenskyy faults Trump · 8 dead on Canary migrant boat · Pakistan, Turkey back Saudi pact
-- A six-event UTC timeline, a pin map of the 15 stories, and a DATE
-  CHECK panel that sets aside nine 26 November stories which are not
-  27 November news.
+  Friday · Germany passes 2027 budget · Lula taps banker as finance chief ·
+  Trump backs Iraq crackdown · Russian flotilla turns back · Cult leader
+  guilty, 123 dead · Karachi collapse kills 8 · US disables 15th blockade
+  ship · Zelenskyy faults Trump on Putin · 8 dead on Canary migrant boat ·
+  Pakistan, Turkey back Saudi pact. The cards use the slim prototype's
+  card template (region-colour top band, circular number badge, source
+  pill and region name in the bottom row).
+- A six-event UTC timeline, a pin map of the 15 stories — drawn at a
+  uniform scale from Natural Earth coastline data, so the continents
+  keep their true proportions — and a DATE CHECK panel that sets aside
+  nine 26 November stories which are not 27 November news.
 
 ## Verification
 

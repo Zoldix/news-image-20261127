@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/news-image-20261127/Zoldix/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 One newspaper front page for **Friday 27 November 2026** (UTC): the day's
-14 main stories from 7 regions in a single 1024×1024 image, set in large
+15 main stories from 7 regions in a single 1024×1024 image, set in large
 type so the page reads at a glance — and at thumbnail size. This
 repository is the entry for the make.fun competition
 `news-image-20261127`. (Slim edition: rebuilt 28 Nov 2026 with only the
@@ -28,12 +28,12 @@ The masthead is the date itself, and the news cutoff is fixed at
   shares rise 15%. (Reuters; CONFIRMED)
 - **Third story:** NZ election ends in deadlock — the final count leaves
   Luxon on 65/130 seats, one short of 66. (AP; CONFIRMED)
-- **Eleven main cards:** 155 drones hit Ukraine · Gaza strikes kill 7 on
+- **Twelve main cards:** 155 drones hit Ukraine · Gaza strikes kill 7 on
   Friday · Germany passes 2027 budget · Lula taps banker · Trump backs
   Iraq crackdown · Russian flotilla turns back · Cult leader guilty,
   123 dead · Karachi collapse kills 8 · US disables 15th blockade ship ·
   Zelenskyy faults Trump · 8 dead on Canary migrant boat
-- A six-event UTC timeline, a pin map of the 14 stories, and a DATE
+- A six-event UTC timeline, a pin map of the 15 stories, and a DATE
   CHECK panel that sets aside nine 26 November stories which are not
   27 November news.
 

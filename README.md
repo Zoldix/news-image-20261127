@@ -39,7 +39,18 @@ The masthead is the date itself, and the news cutoff is fixed at
 - A six-event UTC timeline, a pin map of the 15 stories — drawn at a
   uniform scale from Natural Earth coastline data, so the continents
   keep their true proportions — and a DATE CHECK panel that sets aside
-  nine 26 November stories which are not 27 November news.
+  nine 26 November stories which are not 27 November news. Every map
+  pin sits at the true longitude/latitude of its story (audited in
+  revision 4: New York, Shanghai, Wellington, Kyiv ×2, Gaza, Berlin,
+  Brasilia, Baghdad, Benghazi, Kilifi, Karachi, the Gulf of Oman,
+  El Hierro, Islamabad), with nudges of at most 8 px used only to
+  separate pins in the Europe/Middle East cluster.
+- Revision 4 (28 Nov 2026): the small footer print was removed, the
+  three lead illustrations were re-framed whole inside larger art
+  boxes, the map pins were audited and corrected, and the page was
+  given a higher-contrast, more dramatic broadsheet treatment —
+  deeper navy, a gold rule, larger lead type. No story, headline or
+  figure changed.
 
 ## Verification
 

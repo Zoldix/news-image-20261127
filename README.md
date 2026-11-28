@@ -35,7 +35,13 @@ The masthead is the date itself, and the news cutoff is fixed at
   ship · Zelenskyy faults Trump on Putin · 8 dead on Canary migrant boat ·
   Pakistan, Turkey back Saudi pact. The cards use the slim prototype's
   card template (region-colour top band, circular number badge, source
-  pill and region name in the bottom row).
+  pill and region name in the bottom row); since revision 6 every card
+  also carries a small flat-vector illustration on its right side — a
+  symbolic scene drawn with Pillow primitives (a drone, explosion
+  smoke over a city, a parliament dome, a bank, the White House with
+  an oil barrel, a warship convoy, a church at sunset, rubble, a navy
+  ship, a skyline with the Ukraine flag, a rescue boat, three pact
+  flags with a handshake) — never a portrait of a real person.
 - A six-event UTC timeline, a pin map of the 15 stories — drawn at a
   uniform scale from Natural Earth coastline data, so the continents
   keep their true proportions — and a DATE CHECK panel that sets aside
@@ -61,6 +67,20 @@ The masthead is the date itself, and the news cutoff is fixed at
   the day's real per-region counts (N. America 2, Latin America 1,
   Europe 5, Middle East 3, Africa 1, Asia 2, Oceania 1). Everything
   below the tab bar is the revision 4 page, rebalanced to fit.
+- Revision 6 (28 Nov 2026): the front follows a second, richer
+  reference the user supplied, replacing the revision 5 top where
+  they conflict (the region tab bar is gone). A deep-blue gradient
+  masthead with a drawn globe-and-skyline motif carries a yellow
+  brand pill, the giant white date in condensed bold, a clock-glyph
+  UTC cutoff line and a yellow stat badge (15 stories, 7 regions,
+  10 fields). Headlines switch to condensed bold sans — leads at
+  34px — for thumbnail legibility, every card 4–15 gains the
+  illustration block described above, the map land turns bright
+  green under a "GLOBAL COVERAGE" header pill (pins still at the
+  revision 4 audited coordinates), and the DATE CHECK items gain
+  red x marks. No story, headline or figure changed; four card
+  bodies were re-trimmed to the narrower text zone with every fact
+  and number preserved.
 
 ## Verification
 

@@ -32,7 +32,7 @@ The masthead is the date itself, and the news cutoff is fixed at
   Friday · Germany passes 2027 budget · Lula taps banker · Trump backs
   Iraq crackdown · Russian flotilla turns back · Cult leader guilty,
   123 dead · Karachi collapse kills 8 · US disables 15th blockade ship ·
-  Zelenskyy faults Trump · 8 dead on Canary migrant boat
+  Zelenskyy faults Trump · 8 dead on Canary migrant boat · Pakistan, Turkey back Saudi pact
 - A six-event UTC timeline, a pin map of the 15 stories, and a DATE
   CHECK panel that sets aside nine 26 November stories which are not
   27 November news.

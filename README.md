@@ -112,6 +112,15 @@ The masthead is the date itself, and the news cutoff is fixed at
   A pixel diff against revision 8 confirms every changed pixel
   sits inside the DATE CHECK panel. No story, headline or figure
   changed.
+- Revision 10 (28 Nov 2026): the calendar visual is removed
+  again — it read as confusing. The DATE CHECK items now run in
+  two columns at a larger 15px (the per-item "(26 Nov)" suffix
+  goes; the panel title states the date), the "GLOBAL COVERAGE"
+  pill over the map is removed so the continent labels stand
+  clear, and the map panel narrows and grows taller so the land
+  sits at a more natural proportion, its pins still at their
+  audited true coordinates. No story, headline or figure
+  changed.
 
 ## Verification
 

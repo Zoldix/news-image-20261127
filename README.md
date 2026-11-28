@@ -103,6 +103,15 @@ The masthead is the date itself, and the news cutoff is fixed at
   disc. A pixel diff against revision 7 confirms every changed
   pixel sits inside the three lead art boxes. No story, headline
   or figure changed.
+- Revision 9 (28 Nov 2026): only the DATE CHECK panel changes.
+  The empty right side of the panel gains a flat calendar visual
+  for the day its items belong to: a calendar page with a red
+  "NOV" header band and binder rings, a large navy "26" and a
+  small "THU" beneath it, and a circled red x badge overlapping
+  its bottom-right corner, echoing the x marks beside each item.
+  A pixel diff against revision 8 confirms every changed pixel
+  sits inside the DATE CHECK panel. No story, headline or figure
+  changed.
 
 ## Verification
 
